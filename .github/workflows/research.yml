@@ -25,3 +25,6 @@ jobs:
       - name: Compare publicly served metadata
         if: github.event_name != 'pull_request'
         run: node scripts/live-check.mjs
+      - name: Notify IndexNow once for the study launch
+        if: github.event_name == 'push' && github.event.before == '6936e36f2b8b7e3db21b212bfa16f86c540cde2d' && github.run_attempt == 1
+        run: node scripts/notice-2026-12-28.mjs

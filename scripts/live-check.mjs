@@ -28,3 +28,17 @@ for(const list of c.playlists){
 }
 assert.equal(ids.size,c.track_count);
 console.log('Matched public catalogue, guide links and agent metadata',ids.size,'tracks in',lists.size,'playlists',sel.sha256);
+
+// Verify a reader can get the paper released with this repository. No person-level data.
+import {readFileSync} from 'node:fs';
+const study='https://alberttansinhon.com/listen-and-learn/study/';
+const landing=await read(study);
+assert.ok(landing.includes('From a Question to a Second Song'));
+assert.ok(landing.includes('href="second-song.pdf"'));
+assert.ok(landing.includes('github.com/Albertito-AI/bert-chan-discovery-lab'));
+assert.ok(html.includes('study/'));
+const response=await fetch(study+'second-song.pdf',{redirect:'error',signal:AbortSignal.timeout(20000)});
+assert.equal(response.status,200);
+const pdf=Buffer.from(await response.arrayBuffer()), expected=readFileSync(new URL('../paper/second-song.pdf',import.meta.url));
+assert.ok(pdf.equals(expected),'Public white paper differs from the research release');
+console.log('Study landing page, links and exact PDF verified',pdf.length,'bytes',createHash('sha256').update(pdf).digest('hex'));
