@@ -42,3 +42,7 @@ assert.equal(response.status,200);
 const pdf=Buffer.from(await response.arrayBuffer()), expected=readFileSync(new URL('../paper/second-song.pdf',import.meta.url));
 assert.ok(pdf.equals(expected),'Public white paper differs from the research release');
 console.log('Study landing page, links and exact PDF verified',pdf.length,'bytes',createHash('sha256').update(pdf).digest('hex'));
+
+import {checkFeature,close} from './feature-audit.mjs';
+const now=Date.now();
+if(now<close)console.log('BC01',checkFeature(html,c,await read(site+'feature.js'),now));

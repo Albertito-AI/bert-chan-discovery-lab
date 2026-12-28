@@ -40,6 +40,10 @@ The [listening protocol](protocol/listening.md) specifies four weeks of feature 
 
 The dated source data stay frozen. The daily [workflow](https://github.com/Albertito-AI/bert-chan-discovery-lab/actions) checks whether the current guide, its public metadata and the agent agree. It never plays a song. To run the live check separately use `node scripts/live-check.mjs`. A failure can mean unavailable access, a stale release or a changed interface. Check before drawing conclusions.
 
+The daily job is scheduled for 08.10 UTC. During BC01 it checks the two sequences against their archived order, the fallback button, the study PDF and the served feature script against its checked-in copy. It calculates the expected destination without executing remote code. A delayed or missed run must be logged. A successful run cannot establish what any particular visitor saw.
+
+See the [launch record](results/launch.md) for dated actions, verification and remaining uncertainties.
+
 ## Attribution and boundaries
 
 Albert Tan Sin Hon also produces music as Bert Chan (陳信宏). This is a first-party research project. The author has a promotional and prospective commercial interest in the method. Read [the rights statement](RIGHTS.md) before reuse. Please do not submit private data in issues.
