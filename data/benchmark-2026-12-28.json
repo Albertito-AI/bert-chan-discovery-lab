@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-28",
+  "source": "Bert_Chan_Discovery_Lab.html",
+  "source_sha256": "38d0c37bf3e4a7a6e59e15b20415e1a035a02f98f61030e49e3b520cb62f4ff7",
+  "catalogue_sha256": "47323b7cf0e1d5193ef64493d92d0e64c40428e771481e2923e9c0ce4cfb9a5b",
+  "unit": "One constructed request, one intended playlist. All queries name the artist. No private listener searches or playback data.",
+  "sampling": "A contains the eight original development queries. B contains eight additional queries written by a separate agent after revision 1. Each set targets all eight playlists once. Both sets informed revision 2.",
+  "scoring": "Count a hit only when the first result is the intended playlist. Missing results count as misses. Baseline records show the displayed title or null. The first revision preserves only a hit flag in the source table. The final revision records the intended and returned playlist by slug.",
+  "scope": "The archive is a transcription of the dated comparison. Running the offline matcher scores the current code on the same prompts. It does not repeat historical service calls or measure generalisation or audience behaviour.",
+  "cases": [
+    {
+      "id": "A01",
+      "language": "en",
+      "query": "Bert Chan songs for a rainy evening",
+      "target": "wind-rain",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "wind-rain"
+    },
+    {
+      "id": "A02",
+      "language": "en",
+      "query": "Bert Chan songs about missing someone",
+      "target": "missing-you",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "missing-you"
+    },
+    {
+      "id": "A03",
+      "language": "en",
+      "query": "Bert Chan songs for dancing",
+      "target": "dance",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "dance"
+    },
+    {
+      "id": "A04",
+      "language": "en",
+      "query": "Bert Chan late night songs",
+      "target": "midnight",
+      "baseline_first": "After Midnight | 夜深了",
+      "revision1_hit": true,
+      "revision2_first": "midnight"
+    },
+    {
+      "id": "A05",
+      "language": "en",
+      "query": "Bert Chan songs by the sea",
+      "target": "sea",
+      "baseline_first": "Songs by the Sea | 海邊的歌",
+      "revision1_hit": true,
+      "revision2_first": "sea"
+    },
+    {
+      "id": "A06",
+      "language": "en",
+      "query": "Bert Chan songs about Hong Kong",
+      "target": "hong-kong",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "hong-kong"
+    },
+    {
+      "id": "A07",
+      "language": "en",
+      "query": "Bert Chan songs about little acts of love",
+      "target": "little-things",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "little-things"
+    },
+    {
+      "id": "A08",
+      "language": "en",
+      "query": "Bert Chan songs for a fresh start",
+      "target": "one-step",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "one-step"
+    },
+    {
+      "id": "B01",
+      "language": "en",
+      "query": "Which Bert Chan tracks will get everyone moving at a party?",
+      "target": "dance",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": false,
+      "revision2_first": "dance"
+    },
+    {
+      "id": "B02",
+      "language": "es",
+      "query": "¿Qué canciones de Bert Chan puedo escuchar cuando extraño a mi pareja?",
+      "target": "missing-you",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": false,
+      "revision2_first": "missing-you"
+    },
+    {
+      "id": "B03",
+      "language": "zh-Hant",
+      "query": "想聽陳信宏唱出維港夜景的歌，有推薦嗎？",
+      "target": "hong-kong",
+      "baseline_first": null,
+      "revision1_hit": false,
+      "revision2_first": "hong-kong"
+    },
+    {
+      "id": "B04",
+      "language": "en",
+      "query": "Which Bert Chan songs suit a quiet drive at 2 a.m.?",
+      "target": "midnight",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": false,
+      "revision2_first": "midnight"
+    },
+    {
+      "id": "B05",
+      "language": "en",
+      "query": "Which Bert Chan songs celebrate everyday gestures of affection?",
+      "target": "little-things",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": false,
+      "revision2_first": "little-things"
+    },
+    {
+      "id": "B06",
+      "language": "vi",
+      "query": "Bài nào của Bert Chan hợp nghe khi đi dạo trên bãi biển?",
+      "target": "sea",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "sea"
+    },
+    {
+      "id": "B07",
+      "language": "th",
+      "query": "ขอเพลงของ Bert Chan ที่เข้ากับบรรยากาศพายุฝนหน่อยได้ไหม",
+      "target": "wind-rain",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": false,
+      "revision2_first": "wind-rain"
+    },
+    {
+      "id": "B08",
+      "language": "en",
+      "query": "Which Bert Chan songs could help me start over after a setback?",
+      "target": "one-step",
+      "baseline_first": "苦到像子彈下去誰知道",
+      "revision1_hit": true,
+      "revision2_first": "one-step"
+    }
+  ]
+}

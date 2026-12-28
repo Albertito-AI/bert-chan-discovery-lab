@@ -1,0 +1,458 @@
+[
+  {
+    "item": 1,
+    "language": "en",
+    "slug": "wind-rain",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-wind-rain",
+      "title": "Wind & Rain | 風雨之間",
+      "hit": true
+    }
+  },
+  {
+    "item": 2,
+    "language": "es",
+    "slug": "wind-rain",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    }
+  },
+  {
+    "item": 3,
+    "language": "zh",
+    "slug": "dance",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": null,
+      "title": null,
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-dance",
+      "title": "Shall We Dance? | ¿Bailamos?",
+      "hit": true
+    }
+  },
+  {
+    "item": 4,
+    "language": "en",
+    "slug": "hong-kong",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-hong-kong",
+      "title": "Hong Kong in Song | 唱遊香港",
+      "hit": true
+    }
+  },
+  {
+    "item": 5,
+    "language": "en",
+    "slug": "sea",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-sea",
+      "title": "Songs by the Sea | 海邊的歌",
+      "hit": true
+    }
+  },
+  {
+    "item": 6,
+    "language": "en",
+    "slug": "midnight",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    }
+  },
+  {
+    "item": 7,
+    "language": "en",
+    "slug": "dance",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-dance",
+      "title": "Shall We Dance? | ¿Bailamos?",
+      "hit": true
+    }
+  },
+  {
+    "item": 8,
+    "language": "es",
+    "slug": "midnight",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-midnight",
+      "title": "After Midnight | 夜深了",
+      "hit": true
+    }
+  },
+  {
+    "item": 9,
+    "language": "ko",
+    "slug": "little-things",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    }
+  },
+  {
+    "item": 10,
+    "language": "en",
+    "slug": "one-step",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-one-step",
+      "title": "One Step Forward | 一步一步向前",
+      "hit": true
+    }
+  },
+  {
+    "item": 11,
+    "language": "es",
+    "slug": "dance",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-dance",
+      "title": "Shall We Dance? | ¿Bailamos?",
+      "hit": true
+    }
+  },
+  {
+    "item": 12,
+    "language": "ko",
+    "slug": "missing-you",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    }
+  },
+  {
+    "item": 13,
+    "language": "zh",
+    "slug": "one-step",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": null,
+      "title": null,
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-one-step",
+      "title": "One Step Forward | 一步一步向前",
+      "hit": true
+    }
+  },
+  {
+    "item": 14,
+    "language": "vi",
+    "slug": "midnight",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-wind-rain",
+      "title": "Wind & Rain | 風雨之間",
+      "hit": false
+    }
+  },
+  {
+    "item": 15,
+    "language": "th",
+    "slug": "hong-kong",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-hong-kong",
+      "title": "Hong Kong in Song | 唱遊香港",
+      "hit": true
+    }
+  },
+  {
+    "item": 16,
+    "language": "ko",
+    "slug": "wind-rain",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    }
+  },
+  {
+    "item": 17,
+    "language": "vi",
+    "slug": "sea",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-sea",
+      "title": "Songs by the Sea | 海邊的歌",
+      "hit": true
+    }
+  },
+  {
+    "item": 18,
+    "language": "zh",
+    "slug": "little-things",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": null,
+      "title": null,
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": null,
+      "title": null,
+      "hit": false
+    }
+  },
+  {
+    "item": 19,
+    "language": "th",
+    "slug": "one-step",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-one-step",
+      "title": "One Step Forward | 一步一步向前",
+      "hit": true
+    }
+  },
+  {
+    "item": 20,
+    "language": "en",
+    "slug": "little-things",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-little-things",
+      "title": "Love in the Little Things | 愛在小事裡",
+      "hit": true
+    }
+  },
+  {
+    "item": 21,
+    "language": "vi",
+    "slug": "missing-you",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-missing-you",
+      "title": "Missing You | 想念你的時候",
+      "hit": true
+    }
+  },
+  {
+    "item": 22,
+    "language": "zh",
+    "slug": "hong-kong",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": null,
+      "title": null,
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-hong-kong",
+      "title": "Hong Kong in Song | 唱遊香港",
+      "hit": true
+    }
+  },
+  {
+    "item": 23,
+    "language": "en",
+    "slug": "missing-you",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-missing-you",
+      "title": "Missing You | 想念你的時候",
+      "hit": true
+    }
+  },
+  {
+    "item": 24,
+    "language": "th",
+    "slug": "sea",
+    "baseline": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-b0gz83yngm",
+      "title": "苦到像子彈下去誰知道",
+      "hit": false
+    },
+    "candidate": {
+      "status": 200,
+      "error": null,
+      "id": "bert-chan-sea",
+      "title": "Songs by the Sea | 海邊的歌",
+      "hit": true
+    }
+  }
+]

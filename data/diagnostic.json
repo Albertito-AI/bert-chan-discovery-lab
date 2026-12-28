@@ -1,0 +1,122 @@
+[
+  {
+    "query": "What Bert Chan song goes well with a blustery, rainy afternoon?",
+    "slug": "wind-rain",
+    "language": "en"
+  },
+  {
+    "query": "¿Qué tema de Bert Chan pongo mientras llueve y sopla el viento?",
+    "slug": "wind-rain",
+    "language": "es"
+  },
+  {
+    "query": "想跟朋友跳舞，能放首陳信宏的歌嗎？",
+    "slug": "dance",
+    "language": "zh"
+  },
+  {
+    "query": "Could you play a Bert Chan song about the streets of Hong Kong?",
+    "slug": "hong-kong",
+    "language": "en"
+  },
+  {
+    "query": "Can you recommend a Bert Chan track for a walk along the shore?",
+    "slug": "sea",
+    "language": "en"
+  },
+  {
+    "query": "What Bert Chan track should I put on at 2am?",
+    "slug": "midnight",
+    "language": "en"
+  },
+  {
+    "query": "Which Bert Chan track would get everyone onto the dance floor?",
+    "slug": "dance",
+    "language": "en"
+  },
+  {
+    "query": "¿Me pones algo de Bert Chan para escuchar de madrugada?",
+    "slug": "midnight",
+    "language": "es"
+  },
+  {
+    "query": "소소한 일상 속 사랑을 담은 Bert Chan 노래 들려줄래요?",
+    "slug": "little-things",
+    "language": "ko"
+  },
+  {
+    "query": "Which Bert Chan song might encourage me to try again after a setback?",
+    "slug": "one-step",
+    "language": "en"
+  },
+  {
+    "query": "¿Qué canción de Bert Chan me recomiendas para bailar en pareja?",
+    "slug": "dance",
+    "language": "es"
+  },
+  {
+    "query": "헤어진 사람이 그리울 때 들을 Bert Chan 노래 추천해 줄래요?",
+    "slug": "missing-you",
+    "language": "ko"
+  },
+  {
+    "query": "想聽陳信宏的歌鼓勵自己重新出發，有推薦嗎？",
+    "slug": "one-step",
+    "language": "zh"
+  },
+  {
+    "query": "Hai giờ sáng chưa ngủ, nên nghe bài nào của Bert Chan?",
+    "slug": "midnight",
+    "language": "vi"
+  },
+  {
+    "query": "เปิดเพลงของ Bert Chan ที่เล่าถึงฮ่องกงได้ไหม?",
+    "slug": "hong-kong",
+    "language": "th"
+  },
+  {
+    "query": "비바람 부는 날 듣기 좋은 Bert Chan 곡 추천해 줄래요?",
+    "slug": "wind-rain",
+    "language": "ko"
+  },
+  {
+    "query": "Ra bãi biển thì nên mở bài nào của Bert Chan?",
+    "slug": "sea",
+    "language": "vi"
+  },
+  {
+    "query": "想聽陳信宏唱情侶間的小體貼，有推薦嗎？",
+    "slug": "little-things",
+    "language": "zh"
+  },
+  {
+    "query": "ขอเพลงของ Bert Chan ที่ฟังแล้วอยากสู้ต่อได้ไหม?",
+    "slug": "one-step",
+    "language": "th"
+  },
+  {
+    "query": "Could you play a Bert Chan song about everyday gestures of affection?",
+    "slug": "little-things",
+    "language": "en"
+  },
+  {
+    "query": "Nhớ người yêu ở xa thì nên nghe bài nào của Bert Chan?",
+    "slug": "missing-you",
+    "language": "vi"
+  },
+  {
+    "query": "能推薦一首陳信宏唱香港街景的歌嗎？",
+    "slug": "hong-kong",
+    "language": "zh"
+  },
+  {
+    "query": "Can you play some Bert Chan for when I miss someone far away?",
+    "slug": "missing-you",
+    "language": "en"
+  },
+  {
+    "query": "เดินริมทะเลฟังเพลงไหนของ Bert Chan ดี?",
+    "slug": "sea",
+    "language": "th"
+  }
+]

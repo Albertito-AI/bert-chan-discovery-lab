@@ -1,0 +1,575 @@
+{
+  "url": "https://alberttansinhon.com/listen-and-learn/playlists/",
+  "verified_on": "2026-12-27",
+  "artist": {
+    "name": "Bert Chan",
+    "alternate_name": "陳信宏",
+    "handle": "@chanxinghong",
+    "channel_id": "UC4TOK2rX0iM6xNZhQ82WfTQ",
+    "channel_url": "https://www.youtube.com/@chanxinghong"
+  },
+  "scope": "Selected public songs on the official artist channel, arranged in listening order. Titles retain their original scripts. The channel carries the latest versions.",
+  "rights": "Listen on YouTube. No licence to copy, sample or redistribute recordings is granted here.",
+  "playlist_count": 8,
+  "track_count": 55,
+  "playlists": [
+    {
+      "slug": "dance",
+      "name": "Shall We Dance?",
+      "alternate_name": "¿Bailamos?",
+      "playlist_id": "PLdKh_vKg-VQE",
+      "url": "https://www.youtube.com/playlist?list=PLdKh_vKg-VQE",
+      "description": "A cat keeps the beat. Salsa makes a comeback. Halfway through, a Korean song invites you to dance all night.",
+      "themes": [
+        "dancing",
+        "cat",
+        "salsa",
+        "dance",
+        "bailar",
+        "baile",
+        "gato",
+        "跳舞",
+        "춤",
+        "ritmo",
+        "bailamos"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "Mi Gato Tiene Ritmo",
+          "video_id": "btUqz4U7Wg0",
+          "url": "https://www.youtube.com/watch?v=btUqz4U7Wg0",
+          "listen_url": "https://www.youtube.com/watch?v=btUqz4U7Wg0&list=PLdKh_vKg-VQE&index=1"
+        },
+        {
+          "position": 2,
+          "title": "¿Bailas Estoy Contento",
+          "video_id": "HhQAAu-o2ZU",
+          "url": "https://www.youtube.com/watch?v=HhQAAu-o2ZU",
+          "listen_url": "https://www.youtube.com/watch?v=HhQAAu-o2ZU&list=PLdKh_vKg-VQE&index=2"
+        },
+        {
+          "position": 3,
+          "title": "Regresa La Salsa",
+          "video_id": "QCTQNGP0fhY",
+          "url": "https://www.youtube.com/watch?v=QCTQNGP0fhY",
+          "listen_url": "https://www.youtube.com/watch?v=QCTQNGP0fhY&list=PLdKh_vKg-VQE&index=3"
+        },
+        {
+          "position": 4,
+          "title": "밤새도록 춤을",
+          "video_id": "Sxn2S1XM3Ok",
+          "url": "https://www.youtube.com/watch?v=Sxn2S1XM3Ok",
+          "listen_url": "https://www.youtube.com/watch?v=Sxn2S1XM3Ok&list=PLdKh_vKg-VQE&index=4"
+        },
+        {
+          "position": 5,
+          "title": "Se Fue Bailando",
+          "video_id": "Iy092UfBPhg",
+          "url": "https://www.youtube.com/watch?v=Iy092UfBPhg",
+          "listen_url": "https://www.youtube.com/watch?v=Iy092UfBPhg&list=PLdKh_vKg-VQE&index=5"
+        },
+        {
+          "position": 6,
+          "title": "Bailando Con Tanto “KuKuKu”",
+          "video_id": "5n5rX40CAHk",
+          "url": "https://www.youtube.com/watch?v=5n5rX40CAHk",
+          "listen_url": "https://www.youtube.com/watch?v=5n5rX40CAHk&list=PLdKh_vKg-VQE&index=6"
+        },
+        {
+          "position": 7,
+          "title": "Salsa Pa’ La Gen Z",
+          "video_id": "NMvTad746dQ",
+          "url": "https://www.youtube.com/watch?v=NMvTad746dQ",
+          "listen_url": "https://www.youtube.com/watch?v=NMvTad746dQ&list=PLdKh_vKg-VQE&index=7"
+        }
+      ]
+    },
+    {
+      "slug": "missing-you",
+      "name": "Missing You",
+      "alternate_name": "想念你的時候",
+      "playlist_id": "PLK2XRKBeqe6M",
+      "url": "https://www.youtube.com/playlist?list=PLK2XRKBeqe6M",
+      "description": "An old song brings someone to mind. A message keeps them there. Listen for the final two songs in Thai.",
+      "themes": [
+        "longing",
+        "missing someone",
+        "想念",
+        "思念",
+        "想你",
+        "คิดถึง",
+        "nostalgia",
+        "añoranza"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "你敢閣會轉來",
+          "video_id": "kbr7oekAA7M",
+          "url": "https://www.youtube.com/watch?v=kbr7oekAA7M",
+          "listen_url": "https://www.youtube.com/watch?v=kbr7oekAA7M&list=PLK2XRKBeqe6M&index=1"
+        },
+        {
+          "position": 2,
+          "title": "我还是想你",
+          "video_id": "GpXQSy0VUL0",
+          "url": "https://www.youtube.com/watch?v=GpXQSy0VUL0",
+          "listen_url": "https://www.youtube.com/watch?v=GpXQSy0VUL0&list=PLK2XRKBeqe6M&index=2"
+        },
+        {
+          "position": 3,
+          "title": "思思念念的人啊 II",
+          "video_id": "CWZZQTGpAgE",
+          "url": "https://www.youtube.com/watch?v=CWZZQTGpAgE",
+          "listen_url": "https://www.youtube.com/watch?v=CWZZQTGpAgE&list=PLK2XRKBeqe6M&index=3"
+        },
+        {
+          "position": 4,
+          "title": "我在老歌里想你",
+          "video_id": "YRfVFTGhSdE",
+          "url": "https://www.youtube.com/watch?v=YRfVFTGhSdE",
+          "listen_url": "https://www.youtube.com/watch?v=YRfVFTGhSdE&list=PLK2XRKBeqe6M&index=4"
+        },
+        {
+          "position": 5,
+          "title": "还在等你的晚风",
+          "video_id": "5CxJHIlNHDk",
+          "url": "https://www.youtube.com/watch?v=5CxJHIlNHDk",
+          "listen_url": "https://www.youtube.com/watch?v=5CxJHIlNHDk&list=PLK2XRKBeqe6M&index=5"
+        },
+        {
+          "position": 6,
+          "title": "คิดถึงแต่ต้องทน",
+          "video_id": "BrUNhmWDBTc",
+          "url": "https://www.youtube.com/watch?v=BrUNhmWDBTc",
+          "listen_url": "https://www.youtube.com/watch?v=BrUNhmWDBTc&list=PLK2XRKBeqe6M&index=6"
+        },
+        {
+          "position": 7,
+          "title": "คิดถึงในแชตเดียวกัน II",
+          "video_id": "z_zxGJwn6v4",
+          "url": "https://www.youtube.com/watch?v=z_zxGJwn6v4",
+          "listen_url": "https://www.youtube.com/watch?v=z_zxGJwn6v4&list=PLK2XRKBeqe6M&index=7"
+        }
+      ]
+    },
+    {
+      "slug": "hong-kong",
+      "name": "Hong Kong in Song",
+      "alternate_name": "唱遊香港",
+      "playlist_id": "PLPn3vRWhtIk8",
+      "url": "https://www.youtube.com/playlist?list=PLPn3vRWhtIk8",
+      "description": "Start in Kowloon City, take the MTR to Temple Street and head for Lan Kwai Fong. The last flight passes over Lion Rock.",
+      "themes": [
+        "Hong Kong",
+        "Kowloon City",
+        "九龍城",
+        "廟街",
+        "蘭桂坊",
+        "獅子山",
+        "Temple Street",
+        "Hongkong",
+        "香港",
+        "港鐵",
+        "MTR",
+        "Lion Rock"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "九龍城之戀",
+          "video_id": "-y3EAeqXAb4",
+          "url": "https://www.youtube.com/watch?v=-y3EAeqXAb4",
+          "listen_url": "https://www.youtube.com/watch?v=-y3EAeqXAb4&list=PLPn3vRWhtIk8&index=1"
+        },
+        {
+          "position": 2,
+          "title": "港鐵線上寫的rap",
+          "video_id": "5vGnLUHAC6E",
+          "url": "https://www.youtube.com/watch?v=5vGnLUHAC6E",
+          "listen_url": "https://www.youtube.com/watch?v=5vGnLUHAC6E&list=PLPn3vRWhtIk8&index=2"
+        },
+        {
+          "position": 3,
+          "title": "從廟街到樂園",
+          "video_id": "khKiaonHhrM",
+          "url": "https://www.youtube.com/watch?v=khKiaonHhrM",
+          "listen_url": "https://www.youtube.com/watch?v=khKiaonHhrM&list=PLPn3vRWhtIk8&index=3"
+        },
+        {
+          "position": 4,
+          "title": "廟街到蘭桂坊II",
+          "video_id": "_n4oJ6xsGxk",
+          "url": "https://www.youtube.com/watch?v=_n4oJ6xsGxk",
+          "listen_url": "https://www.youtube.com/watch?v=_n4oJ6xsGxk&list=PLPn3vRWhtIk8&index=4"
+        },
+        {
+          "position": 5,
+          "title": "夜機飛過獅子山",
+          "video_id": "kOBY3gjeK3s",
+          "url": "https://www.youtube.com/watch?v=kOBY3gjeK3s",
+          "listen_url": "https://www.youtube.com/watch?v=kOBY3gjeK3s&list=PLPn3vRWhtIk8&index=5"
+        }
+      ]
+    },
+    {
+      "slug": "midnight",
+      "name": "After Midnight",
+      "alternate_name": "夜深了",
+      "playlist_id": "PLbW4SB2X_vFk",
+      "url": "https://www.youtube.com/playlist?list=PLbW4SB2X_vFk",
+      "description": "The city is still awake. Walk down a corridor at midnight, then open a lunchbox at 3.06 am.",
+      "themes": [
+        "late night",
+        "夜晚",
+        "深夜",
+        "夜深",
+        "midnight",
+        "đêm",
+        "밤",
+        "city",
+        "insomnia"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "冷冷的夜",
+          "video_id": "7uzIYvu5PdE",
+          "url": "https://www.youtube.com/watch?v=7uzIYvu5PdE",
+          "listen_url": "https://www.youtube.com/watch?v=7uzIYvu5PdE&list=PLbW4SB2X_vFk&index=1"
+        },
+        {
+          "position": 2,
+          "title": "오늘 밤은 우리",
+          "video_id": "LInw049Naw0",
+          "url": "https://www.youtube.com/watch?v=LInw049Naw0",
+          "listen_url": "https://www.youtube.com/watch?v=LInw049Naw0&list=PLbW4SB2X_vFk&index=2"
+        },
+        {
+          "position": 3,
+          "title": "Đôi Mắt Lanh Trong Đêm",
+          "video_id": "fPg18fbC5E0",
+          "url": "https://www.youtube.com/watch?v=fPg18fbC5E0",
+          "listen_url": "https://www.youtube.com/watch?v=fPg18fbC5E0&list=PLbW4SB2X_vFk&index=3"
+        },
+        {
+          "position": 4,
+          "title": "Midnight in the Corridor",
+          "video_id": "j3oQNVm_l-I",
+          "url": "https://www.youtube.com/watch?v=j3oQNVm_l-I",
+          "listen_url": "https://www.youtube.com/watch?v=j3oQNVm_l-I&list=PLbW4SB2X_vFk&index=4"
+        },
+        {
+          "position": 5,
+          "title": "夜不夜的城 II",
+          "video_id": "Flchz8LJgk4",
+          "url": "https://www.youtube.com/watch?v=Flchz8LJgk4",
+          "listen_url": "https://www.youtube.com/watch?v=Flchz8LJgk4&list=PLbW4SB2X_vFk&index=5"
+        },
+        {
+          "position": 6,
+          "title": "深夜的在意",
+          "video_id": "BkWFMeikUwU",
+          "url": "https://www.youtube.com/watch?v=BkWFMeikUwU",
+          "listen_url": "https://www.youtube.com/watch?v=BkWFMeikUwU&list=PLbW4SB2X_vFk&index=6"
+        },
+        {
+          "position": 7,
+          "title": "夜色里的温柔 II",
+          "video_id": "1x0U6a6o6PM",
+          "url": "https://www.youtube.com/watch?v=1x0U6a6o6PM",
+          "listen_url": "https://www.youtube.com/watch?v=1x0U6a6o6PM&list=PLbW4SB2X_vFk&index=7"
+        },
+        {
+          "position": 8,
+          "title": "凌晨三点零六分的便当 II",
+          "video_id": "2ZwL_AaPBFM",
+          "url": "https://www.youtube.com/watch?v=2ZwL_AaPBFM",
+          "listen_url": "https://www.youtube.com/watch?v=2ZwL_AaPBFM&list=PLbW4SB2X_vFk&index=8"
+        }
+      ]
+    },
+    {
+      "slug": "little-things",
+      "name": "Love in the Little Things",
+      "alternate_name": "愛在小事裡",
+      "playlist_id": "PLcdlzHGDCEkc",
+      "url": "https://www.youtube.com/playlist?list=PLcdlzHGDCEkc",
+      "description": "Your favourite tea is always in the cupboard. Even when we’re not speaking, I pour you a glass of water.",
+      "themes": [
+        "love",
+        "romance",
+        "care",
+        "小事",
+        "愛",
+        "爱",
+        "tea",
+        "kindness",
+        "amor"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "你爱喝的茶永远备着",
+          "video_id": "VBpWFaowLAQ",
+          "url": "https://www.youtube.com/watch?v=VBpWFaowLAQ",
+          "listen_url": "https://www.youtube.com/watch?v=VBpWFaowLAQ&list=PLcdlzHGDCEkc&index=1"
+        },
+        {
+          "position": 2,
+          "title": "一起吃路边摊",
+          "video_id": "BZ-aHU6TnTQ",
+          "url": "https://www.youtube.com/watch?v=BZ-aHU6TnTQ",
+          "listen_url": "https://www.youtube.com/watch?v=BZ-aHU6TnTQ&list=PLcdlzHGDCEkc&index=2"
+        },
+        {
+          "position": 3,
+          "title": "在你讲冷笑话时仍认真笑",
+          "video_id": "2IpTGQzpFPQ",
+          "url": "https://www.youtube.com/watch?v=2IpTGQzpFPQ",
+          "listen_url": "https://www.youtube.com/watch?v=2IpTGQzpFPQ&list=PLcdlzHGDCEkc&index=3"
+        },
+        {
+          "position": 4,
+          "title": "听你抱怨而不打断",
+          "video_id": "ru0VkVFFv_Y",
+          "url": "https://www.youtube.com/watch?v=ru0VkVFFv_Y",
+          "listen_url": "https://www.youtube.com/watch?v=ru0VkVFFv_Y&list=PLcdlzHGDCEkc&index=4"
+        },
+        {
+          "position": 5,
+          "title": "吵完架仍开车送你回家",
+          "video_id": "fnEsZsaCZOg",
+          "url": "https://www.youtube.com/watch?v=fnEsZsaCZOg",
+          "listen_url": "https://www.youtube.com/watch?v=fnEsZsaCZOg&list=PLcdlzHGDCEkc&index=5"
+        },
+        {
+          "position": 6,
+          "title": "在冷战时仍记得给你倒水",
+          "video_id": "2Ge-Wl2_KVI",
+          "url": "https://www.youtube.com/watch?v=2Ge-Wl2_KVI",
+          "listen_url": "https://www.youtube.com/watch?v=2Ge-Wl2_KVI&list=PLcdlzHGDCEkc&index=6"
+        },
+        {
+          "position": 7,
+          "title": "给你留一盏未关的灯",
+          "video_id": "WT-V_Yj7d5s",
+          "url": "https://www.youtube.com/watch?v=WT-V_Yj7d5s",
+          "listen_url": "https://www.youtube.com/watch?v=WT-V_Yj7d5s&list=PLcdlzHGDCEkc&index=7"
+        },
+        {
+          "position": 8,
+          "title": "陪你到天亮 Stay With You Till Dawn",
+          "video_id": "DVgtmjn8zvg",
+          "url": "https://www.youtube.com/watch?v=DVgtmjn8zvg",
+          "listen_url": "https://www.youtube.com/watch?v=DVgtmjn8zvg&list=PLcdlzHGDCEkc&index=8"
+        }
+      ]
+    },
+    {
+      "slug": "sea",
+      "name": "Songs by the Sea",
+      "alternate_name": "海邊的歌",
+      "playlist_id": "PLef3xq40_j3Q",
+      "url": "https://www.youtube.com/playlist?list=PLef3xq40_j3Q",
+      "description": "Follow the shoreline from 无声的海 to Biển Đêm Rủ Rê. Chinese, Thai and Vietnamese titles share the same stretch of water.",
+      "themes": [
+        "seaside",
+        "coast",
+        "waves",
+        "shore",
+        "sea",
+        "beach",
+        "ocean",
+        "ทะเล",
+        "海",
+        "海邊",
+        "biển",
+        "mar"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "无声的海",
+          "video_id": "DHILPrkwYDg",
+          "url": "https://www.youtube.com/watch?v=DHILPrkwYDg",
+          "listen_url": "https://www.youtube.com/watch?v=DHILPrkwYDg&list=PLef3xq40_j3Q&index=1"
+        },
+        {
+          "position": 2,
+          "title": "ฟ้ากับทะเล",
+          "video_id": "rtY8BSFgDog",
+          "url": "https://www.youtube.com/watch?v=rtY8BSFgDog",
+          "listen_url": "https://www.youtube.com/watch?v=rtY8BSFgDog&list=PLef3xq40_j3Q&index=2"
+        },
+        {
+          "position": 3,
+          "title": "不停海浪",
+          "video_id": "tNam-YqbNF0",
+          "url": "https://www.youtube.com/watch?v=tNam-YqbNF0",
+          "listen_url": "https://www.youtube.com/watch?v=tNam-YqbNF0&list=PLef3xq40_j3Q&index=3"
+        },
+        {
+          "position": 4,
+          "title": "ทะเลในใจเธอ",
+          "video_id": "TdOh4Tk6GhY",
+          "url": "https://www.youtube.com/watch?v=TdOh4Tk6GhY",
+          "listen_url": "https://www.youtube.com/watch?v=TdOh4Tk6GhY&list=PLef3xq40_j3Q&index=4"
+        },
+        {
+          "position": 5,
+          "title": "Biển Đêm Rủ Rê",
+          "video_id": "vHj3zb98PJk",
+          "url": "https://www.youtube.com/watch?v=vHj3zb98PJk",
+          "listen_url": "https://www.youtube.com/watch?v=vHj3zb98PJk&list=PLef3xq40_j3Q&index=5"
+        }
+      ]
+    },
+    {
+      "slug": "wind-rain",
+      "name": "Wind & Rain",
+      "alternate_name": "風雨之間",
+      "playlist_id": "PLXlVSH0CznM8",
+      "url": "https://www.youtube.com/playlist?list=PLXlVSH0CznM8",
+      "description": "A Spanish breeze gives way to a promise to pick someone up when it rains. Take a walk in the rain before the final goodbye.",
+      "themes": [
+        "rain",
+        "wind",
+        "風",
+        "雨",
+        "风",
+        "brisa",
+        "weather",
+        "lluvia"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "Corazón Revuelto y Brisa Traviesa",
+          "video_id": "28Bios_4tr8",
+          "url": "https://www.youtube.com/watch?v=28Bios_4tr8",
+          "listen_url": "https://www.youtube.com/watch?v=28Bios_4tr8&list=PLXlVSH0CznM8&index=1"
+        },
+        {
+          "position": 2,
+          "title": "Wind & Rain",
+          "video_id": "8oxlbBQR9sk",
+          "url": "https://www.youtube.com/watch?v=8oxlbBQR9sk",
+          "listen_url": "https://www.youtube.com/watch?v=8oxlbBQR9sk&list=PLXlVSH0CznM8&index=2"
+        },
+        {
+          "position": 3,
+          "title": "风 吹走了牵挂",
+          "video_id": "0D1q8uE9x6c",
+          "url": "https://www.youtube.com/watch?v=0D1q8uE9x6c",
+          "listen_url": "https://www.youtube.com/watch?v=0D1q8uE9x6c&list=PLXlVSH0CznM8&index=3"
+        },
+        {
+          "position": 4,
+          "title": "下雨时接你回家",
+          "video_id": "c1AMJ6RDsVU",
+          "url": "https://www.youtube.com/watch?v=c1AMJ6RDsVU",
+          "listen_url": "https://www.youtube.com/watch?v=c1AMJ6RDsVU&list=PLXlVSH0CznM8&index=4"
+        },
+        {
+          "position": 5,
+          "title": "風一吹嗰日",
+          "video_id": "wMzTy94TOgI",
+          "url": "https://www.youtube.com/watch?v=wMzTy94TOgI",
+          "listen_url": "https://www.youtube.com/watch?v=wMzTy94TOgI&list=PLXlVSH0CznM8&index=5"
+        },
+        {
+          "position": 6,
+          "title": "等风来时",
+          "video_id": "kcWcwZa3L04",
+          "url": "https://www.youtube.com/watch?v=kcWcwZa3L04",
+          "listen_url": "https://www.youtube.com/watch?v=kcWcwZa3L04&list=PLXlVSH0CznM8&index=6"
+        },
+        {
+          "position": 7,
+          "title": "雨中漫步",
+          "video_id": "UQvNmpNORWU",
+          "url": "https://www.youtube.com/watch?v=UQvNmpNORWU",
+          "listen_url": "https://www.youtube.com/watch?v=UQvNmpNORWU&list=PLXlVSH0CznM8&index=7"
+        },
+        {
+          "position": 8,
+          "title": "雨中散场",
+          "video_id": "HB6LGq_g3Mo",
+          "url": "https://www.youtube.com/watch?v=HB6LGq_g3Mo",
+          "listen_url": "https://www.youtube.com/watch?v=HB6LGq_g3Mo&list=PLXlVSH0CznM8&index=8"
+        }
+      ]
+    },
+    {
+      "slug": "one-step",
+      "name": "One Step Forward",
+      "alternate_name": "一步一步向前",
+      "playlist_id": "PLI9UotM5XaSM",
+      "url": "https://www.youtube.com/playlist?list=PLI9UotM5XaSM",
+      "description": "Start with one small step in Spanish. Keep going through songs about picking yourself up and finding the courage to love.",
+      "themes": [
+        "hope",
+        "starting over",
+        "resilience",
+        "encouragement",
+        "向前",
+        "勇气",
+        "勇氣",
+        "esperanza"
+      ],
+      "tracks": [
+        {
+          "position": 1,
+          "title": "Un paso pequeño",
+          "video_id": "MDXJFc6ab3A",
+          "url": "https://www.youtube.com/watch?v=MDXJFc6ab3A",
+          "listen_url": "https://www.youtube.com/watch?v=MDXJFc6ab3A&list=PLI9UotM5XaSM&index=1"
+        },
+        {
+          "position": 2,
+          "title": "试着往前走",
+          "video_id": "kOYAtrYW_VI",
+          "url": "https://www.youtube.com/watch?v=kOYAtrYW_VI",
+          "listen_url": "https://www.youtube.com/watch?v=kOYAtrYW_VI&list=PLI9UotM5XaSM&index=2"
+        },
+        {
+          "position": 3,
+          "title": "好起来 II",
+          "video_id": "yv14G4SjT6U",
+          "url": "https://www.youtube.com/watch?v=yv14G4SjT6U",
+          "listen_url": "https://www.youtube.com/watch?v=yv14G4SjT6U&list=PLI9UotM5XaSM&index=3"
+        },
+        {
+          "position": 4,
+          "title": "ย่างต่อ II",
+          "video_id": "S6EHrsbcsHE",
+          "url": "https://www.youtube.com/watch?v=S6EHrsbcsHE",
+          "listen_url": "https://www.youtube.com/watch?v=S6EHrsbcsHE&list=PLI9UotM5XaSM&index=4"
+        },
+        {
+          "position": 5,
+          "title": "自己来证明",
+          "video_id": "L5kDyE-535Y",
+          "url": "https://www.youtube.com/watch?v=L5kDyE-535Y",
+          "listen_url": "https://www.youtube.com/watch?v=L5kDyE-535Y&list=PLI9UotM5XaSM&index=5"
+        },
+        {
+          "position": 6,
+          "title": "如果爱是勇敢",
+          "video_id": "RDCQO3LyW6I",
+          "url": "https://www.youtube.com/watch?v=RDCQO3LyW6I",
+          "listen_url": "https://www.youtube.com/watch?v=RDCQO3LyW6I&list=PLI9UotM5XaSM&index=6"
+        },
+        {
+          "position": 7,
+          "title": "仆街起身",
+          "video_id": "44LezK3qY2w",
+          "url": "https://www.youtube.com/watch?v=44LezK3qY2w",
+          "listen_url": "https://www.youtube.com/watch?v=44LezK3qY2w&list=PLI9UotM5XaSM&index=7"
+        }
+      ]
+    }
+  ]
+}

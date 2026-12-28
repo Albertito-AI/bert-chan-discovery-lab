@@ -1,0 +1,15 @@
+{
+  "name": "bert-chan-discovery-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline playlist retrieval and evaluation for the Bert Chan music catalogue",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/rank.test.mjs tests/diagnostic.test.mjs tests/listening.test.mjs",
+    "evaluate": "node scripts/evaluate.mjs",
+    "evaluate:diagnostic": "node scripts/diagnostic.mjs"
+  }
+}
