@@ -29,8 +29,11 @@ export function createRanker(catalogue) {
   const lists = catalogue.playlists.map(p => {
     const names = [p.name, p.alternate_name].map(fold);
     const tags = p.themes.map(fold);
-    const terms = new Set([...names, ...tags, ...(phrases[p.slug] ?? []).map(fold)]);
-    return { p, names, tags, terms: [...terms].filter(Boolean) };
+    const unique = new Set([...names, ...tags, ...(phrases[p.slug] ?? []).map(fold)]);
+    const terms = [...unique].filter(Boolean).map(term => ({
+      term, direct: unspaced.test(term), paddedTerm: ' ' + term + ' '
+    }));
+    return { p, names, joinedName: names.join(' '), tags, terms };
   });
   return function rank(query) {
     const text = fold(query);
@@ -40,21 +43,29 @@ export function createRanker(catalogue) {
     const topic = (named || music.test(text)) && !excluded.test(text);
     const padded = ' ' + text + (clock.test(text) ? ' midnight ' : ' ');
     const hits = [];
-    for (const { p, names, tags, terms } of lists) {
+    for (const { p, names, joinedName, tags, terms } of lists) {
       let score = 0;
       if ([p.playlist_id, 'bert-chan-' + p.slug].includes(query)) score = 200;
-      else if (names.join(' ') === text || [text, rest, subject].some(t => t && names.includes(t))) {
+      else if (joinedName === text || [text, rest, subject].some(t => t && names.includes(t))) {
         score = text.includes('playlist') ? 110 : 90;
       } else if (subject && (tags.includes(subject) ||
         (subject.length > 4 && names.some(n => n.startsWith(subject + ' '))))) score = 60;
       else if (subject.length >= 3 && names.some(n => n.includes(subject)) &&
         (named || /[^\x00-\x7f]/.test(subject) || subject.includes(' '))) score = 45;
 
-      const matches = topic ? terms.filter(t => unspaced.test(t)
-        ? text.includes(t) : padded.includes(' ' + t + ' ')) : [];
+      const matches = [];
+      let longest = 0;
+      if (topic) {
+        for (const { term, direct, paddedTerm } of terms) {
+          if (direct ? text.includes(term) : padded.includes(paddedTerm)) {
+            matches.push(term);
+            longest = Math.max(longest, term.length);
+          }
+        }
+      }
       // Within the topic band, the longest matching phrase wins, capped at
       // 15 UTF-16 code units. Case IDs and labels are never read by the ranker.
-      if (matches.length) score = Math.max(score, 66 + Math.min(15, Math.max(...matches.map(t => t.length))));
+      if (matches.length) score = Math.max(score, 66 + Math.min(15, longest));
       if (score) hits.push({ slug: p.slug, score, matches, name: p.name, url: p.url,
         opening: p.tracks.slice(0, 2).map(t => ({ title: t.title, url: t.listen_url })) });
     }
