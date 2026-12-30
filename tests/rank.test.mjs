@@ -76,6 +76,27 @@ test('Mixed-domain and negated requests do not trigger broad music suggestions',
   assert.deepEqual(rank('Bert Chan songs for a rainy evening')[0].matches, ['rainy']);
 });
 
+test('Large theme lists preserve term order, word boundaries and independent query results', () => {
+  const characters = Array.from({ length: 4096 }, (_, i) => String.fromCodePoint(0x4e00 + i));
+  const phrase = 'an exceptionally long phrase';
+  const themes = ['storm', 'DÉJÀ', 'dance', ...characters, '雨中', 'deja', 'เพลง', '바람', phrase];
+  const playlists = ['z', 'a'].map(slug => ({
+    slug, name: 'Example', alternate_name: 'Otro', themes, tracks: [], playlist_id: 'PL' + slug
+  }));
+  const original = structuredClone(playlists);
+  const search = createRanker({ playlists });
+  const query = `music ${phrase} dancers brainstorm ฟังเพลงใหม่ 바람이 déjà ${characters.join('')}雨中散步`;
+  const expected = ['deja', ...characters, '雨中', 'เพลง', '바람', phrase];
+  const hits = search(query);
+  assert.deepEqual(hits.map(hit => [hit.slug, hit.score]), [['a', 81], ['z', 81]]);
+  assert.deepEqual(hits[0].matches, expected);
+  hits[0].matches.length = 0;
+  assert.deepEqual(hits[1].matches, expected);
+  assert.deepEqual(search(query)[0].matches, expected);
+  assert.deepEqual(search('music storm')[0].matches, ['storm']);
+  assert.deepEqual(playlists, original);
+});
+
 test('CLI distinguishes archived matches from newly computed results', () => {
   const result = run(['--json']);
   assert.equal(result.status, 0, result.stderr);
