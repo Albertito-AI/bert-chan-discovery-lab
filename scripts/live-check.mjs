@@ -2,7 +2,7 @@
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 const site='https://alberttansinhon.com/listen-and-learn/playlists/';
-const agent='https://albert-agent-network.travelingbert.chatgpt.site/provenance.json';
+const agent='https://alberttansinhon.com/research-agent/provenance.json';
 async function read(url){
  const result=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(20000),headers:{'User-Agent':'BertChanDiscoveryLab/1.0 (catalogue consistency)'}});
  assert.equal(result.status,200,url);

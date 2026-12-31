@@ -6,7 +6,7 @@
 
 A visitor who remembers a tune's title has an easy search. What happens when all they can say is that they want a song for a rainy evening? This project traces how an artist's catalogue can answer that question and tests what the first answer actually contains.
 
-[Listen by theme](https://alberttansinhon.com/listen-and-learn/playlists/) · [Artist channel](https://www.youtube.com/@chanxinghong) · [Research agent](https://albert-agent-network.travelingbert.chatgpt.site/search?q=Bert%20Chan%20songs%20for%20a%20rainy%20evening) · [Author](https://alberttansinhon.com/) · [ORCID](https://orcid.org/0009-0001-8996-7933)
+[Listen by theme](https://alberttansinhon.com/listen-and-learn/playlists/) · [Artist channel](https://www.youtube.com/@chanxinghong) · [Research agent](https://alberttansinhon.com/research-agent/search?q=Bert%20Chan%20songs%20for%20a%20rainy%20evening) · [Author](https://alberttansinhon.com/) · [ORCID](https://orcid.org/0009-0001-8996-7933)
 
 ## What we observed
 
