@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "test": "node --test tests/rank.test.mjs tests/diagnostic.test.mjs tests/listening.test.mjs tests/feature.test.mjs",
+    "test": "node --test",
     "evaluate": "node scripts/evaluate.mjs",
     "evaluate:diagnostic": "node scripts/diagnostic.mjs"
   }
